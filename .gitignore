@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+# Local data and results (never commit datasets or real images)
+data/
+outputs/
+# Secrets / OS / editor
+.env
+.DS_Store
+Thumbs.db
+.vscode/

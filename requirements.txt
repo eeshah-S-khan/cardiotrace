@@ -1,0 +1,11 @@
+streamlit>=1.51
+numpy>=1.26
+pandas>=2.1
+opencv-python-headless>=4.9
+scikit-image>=0.26
+scipy>=1.11
+matplotlib>=3.8
+pillow>=10.0
+tifffile>=2023.9
+imagecodecs>=2023.9
+pytest>=8.0
