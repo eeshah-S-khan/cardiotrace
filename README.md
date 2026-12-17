@@ -55,7 +55,7 @@ All processing lives in the `cardiotrace/` package; `app.py` is the only file th
 Windows PowerShell:
 
 ```powershell
-git clone https://github.com/YOUR-USERNAME/cardiotrace.git
+git clone https://github.com/eeshah-S-khan/cardiotrace.git
 cd cardiotrace
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
